@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">USB Camera</string>
+    <string name="status_waiting">Waiting for USB-C camera…</string>
+    <string name="status_connecting">Connecting camera…</string>
+    <string name="status_live">Live</string>
+    <string name="empty_title">No USB-C Camera Connected</string>
+    <string name="empty_subtitle">Plug in a USB-C UVC camera (or OTG adapter) to view live footage, take photos, and record videos.</string>
+    <string name="btn_reconnect">Scan / Reconnect</string>
+    <string name="btn_photo_desc">Take Photo</string>
+    <string name="btn_video_desc">Record Video</string>
+    <string name="btn_select_camera_desc">Select USB Camera</string>
+    <string name="btn_gallery_desc">Open Last Capture</string>
+    <string name="photo_saved">Photo saved to Pictures/USBCamera</string>
+    <string name="video_saved">Video saved to Movies/USBCamera</string>
+    <string name="camera_permission_needed">Camera permission is required on Android 10+ to access USB cameras.</string>
+    <string name="no_usb_camera_found">No USB-C UVC camera detected. Check the cable/OTG connection.</string>
+    <string name="mode_fit">Fit</string>
+    <string name="mode_stretch">Stretch</string>
+    <string name="toast_mode_fit">Preview: Fit to screen</string>
+    <string name="toast_mode_stretch">Preview: Stretch to screen</string>
+    <string name="btn_scale_mode_desc">Switch between Fit and Stretch preview</string>
+</resources>

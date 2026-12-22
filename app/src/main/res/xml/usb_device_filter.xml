@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Standard USB Video Class (UVC) via IAD (Miscellaneous class 0xEF, subclass 0x02) -->
+    <usb-device class="239" subclass="2" />
+    <!-- Direct USB Video Class (0x0E) -->
+    <usb-device class="14" />
+    <!-- Generic USB 2.0 UVC PC cameras / endoscopes (VID 0x1908 / PID 0x2311) -->
+    <usb-device vendor-id="6408" product-id="8977" />
+</resources>
